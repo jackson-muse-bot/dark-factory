@@ -1,0 +1,6 @@
+{
+  "workspace": "band-work",
+  "sessions": 0,
+  "models": {},
+  "note": "All seats ran OpenCode with free models (opencode/iceman-free, opencode/nemotron-3.5-lightning-free), which harness usage does not read; model, time and $0 spend are reported in FACTORY.md."
+}
